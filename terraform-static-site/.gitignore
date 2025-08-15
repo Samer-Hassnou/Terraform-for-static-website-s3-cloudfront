@@ -1,0 +1,12 @@
+﻿# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.backup
+
+# AWS credentials
+*.pem
+
+# System files
+.DS_Store
+*.log
